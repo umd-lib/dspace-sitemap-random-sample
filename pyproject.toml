@@ -1,0 +1,29 @@
+[project]
+name = "dspace-sitemap-random-sample"
+version = "0.0.1"
+description = "Generates a random sample of items from a DSpace sitemap."
+readme = "README.md"
+requires-python = ">=3.14.0"
+dependencies = [
+    "beautifulsoup4>=4.4.0",
+    "requests-ratelimiter>=0.9.2",
+    "ultimate-sitemap-parser>=1.8.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "ruff>=0.14.5",
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+pythonpath = ["src"]
+
+[tool.ruff]
+    indent-width = 2
+    line-length = 120
+
+[tool.ruff.format]
+    quote-style = "single"
